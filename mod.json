@@ -1,17 +1,17 @@
 {
-	"geode": "5.0.0-beta.4",
+	"geode": "5.10.1",
 	"gd": {
 		"win": "2.2081",
 		"mac": "2.2081",
 		"ios": "2.2081",
 		"android": "2.2081"
 	},
-	"version": "v1.4.8",
+	"version": "v1.4.9",
 	"id": "raydeeux.frickglow",
 	"name": "FrickGlow",
 	"developer": "RayDeeUx",
 	"description": "Hides all glow-related objects (including glow from blocks).",
-	"repository": "https://github.com/RayDeeUx/FrickGlow",
+	"repository": "https://codeberg.org/RayDeeUx/FrickGlow",
 	"settings": {
 		"enabled": {
 			"name": "Enabled",

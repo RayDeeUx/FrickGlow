@@ -20,7 +20,7 @@ class $modify(MyGameObject, GameObject) {
 	}
 	void setVisible(bool isVisible) {
 		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled") || !Mod::get()->getSettingValue<bool>("hideGlowDecoFinal")) return GameObject::setVisible(isVisible);
-		if (const bool isGradientObject = std::ranges::binary_search(iHateGradients.begin(), iHateGradients.end(), this->m_objectID)) return GameObject::setVisible(false);
+		if (std::ranges::binary_search(iHateGradients.begin(), iHateGradients.end(), this->m_objectID)) return GameObject::setVisible(false);
 		GameObject::setVisible(isVisible);
 	}
 };
