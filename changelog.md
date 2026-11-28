@@ -1,4 +1,6 @@
 # FrickGlow Changelog
+## v1.4.10
+- 2.2091 as a game update was a net negative.
 ## v1.4.9
 - Minor refactors.
 ## v1.4.8
