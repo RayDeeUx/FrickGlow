@@ -1,4 +1,4 @@
-#include <ninxout.options_api/include/API.hpp>
+#include <ninxout.options_api/API.hpp>
 #include <Geode/modify/GameObject.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
